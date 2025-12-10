@@ -19,7 +19,7 @@
       
       <Card title="Average Sale" custom-class="bg-purple-50">
         <div class="text-3xl font-bold text-purple-600">
-          ${{ formatNumber(farmerStore.totalRevenue / farmerStore.totalSales) }}
+          ${{ farmerStore.totalSales > 0 ? formatNumber(farmerStore.totalRevenue / farmerStore.totalSales) : '0.00' }}
         </div>
       </Card>
     </div>
